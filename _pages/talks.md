@@ -9,6 +9,9 @@ nav_order: 7
 
 ## 2026
 
+**The Paradox of AI Alignment** *(talk)* · [slides]({{ '/assets/pdf/talks/Paradox_of_AI_Alignment_ACRAI_2026.pdf' | relative_url }})
+Antwerp Center on Responsible AI (ACRAI Talks), 2026
+
 **Cash or Comfort? How LLMs Value Your Inconvenience** *(talk)*
 FAIR (Flanders AI Research Program), Research Day, 2026
 
