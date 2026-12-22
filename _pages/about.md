@@ -33,7 +33,7 @@ I am a third-year PhD student in Machine Learning at the University of Antwerp, 
 
 <p style="margin-bottom: 0;">My research focuses on <strong>machine learning interpretability</strong>, aiming to deepen our understanding of AI systems, specifically:</p>
 <ul>
-  <li>Representation learning to understand and mitigate LLM misalignment (current focus),</li>
+  <li>Improving LLM alignment through post-training dynamics and representation geometry (current focus),</li>
   <li>Behavioural misalignment in LLMs (<em><a href="https://doi.org/10.1145/3799434">CACM</a></em>),</li>
   <li>Explaining computer vision models (<em><a href="https://doi.org/10.1038/s41598-026-68191-5">Sci.&nbsp;Rep.</a></em>),</li>
   <li>Human-centred explanations (<em><a href="https://doi.org/10.1007/978-3-032-08327-2_5">XAI&nbsp;Conf.</a></em>),</li>
